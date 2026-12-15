@@ -61,6 +61,7 @@ alias gcom="git commit"
 alias gdiff="git diff"
 alias gstapush="git stash push"
 alias gstapop="git stash pop"
+alias wtc="curl -sL https://whatthecommit.com/index.txt"
 
 alias glances="glances --enable-plugin sensors"
 alias ssh="TERM=xterm-256color ssh"
@@ -78,7 +79,7 @@ alias nr="NIXPKGS_ALLOW_UNFREE=1 nix run --impure"
 HISTFILE=~/.zsh_history
 HISTSIZE=100000
 SAVEHIST=100000
-setopt appendhistory
+setopt SHARE_HISTORY
 
 source <(fzf --zsh)
 
@@ -91,5 +92,6 @@ function loadnvm() {
   #[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
   . /usr/share/nvm/init-nvm.sh
 }
+
 
 
